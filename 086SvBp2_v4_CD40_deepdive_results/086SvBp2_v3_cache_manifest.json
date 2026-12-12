@@ -1,0 +1,41 @@
+{
+  "bar_increment": 0,
+  "cgr_enter": "installed:cgr_enter(5.1.0)",
+  "deviations": [
+    "[QTL_FETCH_ERR] CommonMind:DLPFC_naive[tx]: ValueError: iteration failed (error code -2)",
+    "[QTL_FETCH_ERR] CommonMind:DLPFC_naive[leafcutter]: OSError: could not open b'https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000008/QTD000079/QTD000079.cc.tsv.gz",
+    "[EBI_MANIFEST_ERR] HTTP GET failed for https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000005/QTD000053/QTD000053.cc.tsv.gz: <urlopen error [Errno 111] Connection refused>",
+    "[GWAS_UNAVAILABLE] MS_IMSGC: PUBLIC_EBI_ERR(<urlopen error [Errno 111] Connection refused>)"
+  ],
+  "elapsed_sec": 134.48,
+  "enter_twas": "installed:enter_twas(1.4.0)",
+  "files": {
+    "086SvBp2_v4_CD40_CS95_overlap.csv": "6a19cd73ecdfa96b7ffa627d862be0dec1d424024d13039ffdf6ae14fdc440f9",
+    "086SvBp2_v4_CD40_EB_SuSiE_RSS.csv": "511327d55ad9259cd45c5454dffcbbe25b6369c3448126b60389d6559939aa99",
+    "086SvBp2_v4_CD40_bryois_8celltype_eqtls.csv": "a37c562398be1293c594924333a684ac73576300dfa66907873eee42088638f0",
+    "086SvBp2_v4_CD40_bryois_celltype_coloc.csv": "b6872d4fed6c2abb498f045051cbb387c16d4029cd563b483f1340acecd28c71",
+    "086SvBp2_v4_CD40_celltype_isoform_coloc.csv": "098271eb2fa87173ba58c53da957ab5442548b53e52c069eea9a8211dc107095",
+    "086SvBp2_v4_CD40_cross_cone_summary.csv": "828d98bb8160917c8dd3844536e02221329b711c94c7004df4175380dd371804",
+    "086SvBp2_v4_CD40_polarity_alignment.csv": "d009208656ce7c33de3cc0a20470fe7fea4fa78a94ee7f37242ea19d365aaa71",
+    "086SvBp2_v4_HyPrColoc_results.json": "ec6898b3a8cc377a1dfe5258a5c54527186b14d858aa66be0438efb08048ff2c",
+    "086SvBp2_v4_asset_audit.csv": "6a8ed045634b74855cd09b507cad0e1f4c2a8b01677e59e22c70966129857651",
+    "086SvBp2_v4_dual_ledger.json": "c4216ea063509f0134994507e6892d748c4d0a34f8c04cfd32e12433cecea7dc",
+    "Fig1_086SvBp2_v4_CD40_celltype_isoform_coloc.pdf": "4ceb3a22a36c34d3e2364c0ac140015c41ae36f9880617897643d2558c22b42f",
+    "Fig1_086SvBp2_v4_CD40_celltype_isoform_coloc.png": "574f9c5e487f6353eb40aa513e2cc4b9ee49013e5c5d6b652dceec83d68bbcd5",
+    "Fig2_086SvBp2_v4_CD40_polarity_alignment.pdf": "80bce6e115a1e5490f87f0234eb5739745cd7a019e91390495d563e44c3c33d7",
+    "Fig2_086SvBp2_v4_CD40_polarity_alignment.png": "5250ba4c6713c4a24a55e1c9ac66e79dd0c3b0ee9e4b65dadf7af68fc290b8c8",
+    "Fig3_086SvBp2_v4_CD40_bryois_8celltype_Fstat.pdf": "ee55352bd7658173df77aa1b3dc2a906b94ff997de206cd028c6993e24f9eedc",
+    "Fig3_086SvBp2_v4_CD40_bryois_8celltype_Fstat.png": "a1a18389ca80c4051b9ab4958787b29dd67e846a4cbaaf91c4ccdf5070a52305",
+    "Fig4_086SvBp2_v4_bryois_neurovascular_coloc.pdf": "b5a7d20c95d3985542dc14e70c3c68cc8cf5664cdd67ec7fda4e024f4e383383",
+    "Fig4_086SvBp2_v4_bryois_neurovascular_coloc.png": "7056fcb17da81540f05cc7dcefa13161ce783299d1f7df20002c1e2e2f16433c"
+  },
+  "n_bryois_coloc": 12,
+  "n_bryois_ct": 4,
+  "n_cs_overlaps": 1,
+  "n_figures": 8,
+  "n_polarity_rows": 15,
+  "n_qtl_coloc_pairs": 30,
+  "n_susie_models": 3,
+  "study_id": "086SvBp2",
+  "version": "v4.0-Enter-CD40-DeepDive"
+}

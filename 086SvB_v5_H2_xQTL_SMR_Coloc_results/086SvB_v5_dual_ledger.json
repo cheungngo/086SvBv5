@@ -1,0 +1,35 @@
+{
+  "study_id": "086SvB",
+  "version": "v5.0-Enter",
+  "bar_increment": 0,
+  "tabix_backend": "pysam(0.24.1)",
+  "H2_FINEMAP_COLOC": [],
+  "H2_FINEMAPPED": [
+    {
+      "Gene": "CD40",
+      "Trait": "SCZ2026_EUR",
+      "Dataset": "GTEx:brain_putamen",
+      "Top_SNP": "rs4239702",
+      "b_smr": -0.09105,
+      "p_smr": 0.0005247634232418525,
+      "p_heidi": 0.76174,
+      "PP_H4": 0.98088,
+      "SuSiE_PIP": 0.0233
+    },
+    {
+      "Gene": "CD40",
+      "Trait": "SCZ2026_EUR",
+      "Dataset": "ROSMAP:brain_naive",
+      "Top_SNP": "rs4239702",
+      "b_smr": -0.10627,
+      "p_smr": 4.254490461874939e-05,
+      "p_heidi": 0.39246,
+      "PP_H4": 0.98598,
+      "SuSiE_PIP": 0.01197
+    }
+  ],
+  "H1_count": 1138,
+  "deviations": [
+    "[TABIX_PARTIAL_ERR] GTEx:brain_hippocampus: 1 errors (first: open(https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000181/QTD000181.all.tsv.gz): could not open file `https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000181/QTD000181.all.tsv.gz`)"
+  ]
+}

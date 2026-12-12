@@ -1,0 +1,297 @@
+======================================================================================================================
+STUDY 086SvBp2 (v4.0-Enter-CD40-DeepDive) — VERY DETAILED 12-SECTION MASTER SUMMARY
+Locus: CD40 (ENSG00000101017, chr20q13.12, b38:46118240-46130378)
+Epistemic Lock: BAR_INCREMENT=0 | bot_MISS != 0.0 | Strict UBERON/CL BiologicalCone
+======================================================================================================================
+
+[SECTION 0] RUN METADATA, ENGINE VERSIONS, UPSTREAM 086SvB BASELINE & PUBLIC DATA ASSET AUDIT
+----------------------------------------------------------------------------------------------------------------------
+Timestamp UTC     : 2026-12-12 06:19:37 UTC
+Elapsed Seconds   : 134.48s
+cgr_enter Engine  : installed:cgr_enter(5.1.0)
+enter_twas Engine : installed:enter_twas(1.4.0)
+Upstream 086SvB   : {"Gene": "CD40", "Role": "Independent_Anchor_14", "best_dataset": "ROSMAP:brain_naive", "best_tier": "H2_FINEMAPPED", "best_trait": "SCZ2026_EUR", "max_F": 71.35, "max_PIP": 0.0939, "max_PPH4": 0.986, "min_p_smr": 2.3527698312381864e-05, "n_datasets": 10, "n_pairs": 60, "n_traits": 6, "source": "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/tables/086SvB_v5_per_gene_best_evidence.csv"}
+Summary Counts    : Bryois_CT=4/8 | Bryois_Coloc=12 | QTLxGWAS_Pairs=30 (isoform_sQTL=0) | SuSiE_Models=3 | Polarity_Rows=15
+
+0A. Public Data & LD Panel Audit:
+                                        Asset                   Category                                                                                                                                                   Source                                                              Status
+                          LD::1000G_EUR_PLINK        Reference_LD(n=503)                                             /content/drive/MyDrive/Dr Uccello/00_Studies/082_Depression_symptoms/082AvB_data/ref_1000g_eur/g1000_eur.bed                                                               READY
+              QTL::Bryois2022_8CellType_chr20 Brain_8CellType_snRNA_eQTL                                                                                                                       https://zenodo.org/records/7276971                                               READY(4/8 cell types)
+          QTL::Young_2019:microglia_naive[ge]                  Microglia                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000031/QTD000559/QTD000559.all.tsv.gz                                         READY(1 traits|CACHED|0.1s)
+                  QTL::ROSMAP:brain_naive[ge]               Brain_ROSMAP                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000025/QTD000434/QTD000434.all.tsv.gz                                         READY(1 traits|CACHED|0.1s)
+          QTL::Young_2019:microglia_naive[tx]                  Microglia                                                           https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000031/QTD000561/QTD000561.cc.tsv.gz                                   READY(0 traits|TABIX_PYSAM|15.2s)
+  QTL::Young_2019:microglia_naive[leafcutter]                  Microglia                                                           https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000031/QTD000563/QTD000563.cc.tsv.gz                                   READY(0 traits|TABIX_PYSAM|17.4s)
+              QTL::CommonMind:DLPFC_naive[ge]          Brain_Bulk_Cohort                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000008/QTD000075/QTD000075.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+                      QTL::BrainSeq:brain[ge]          Brain_Bulk_Cohort                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000005/QTD000051/QTD000051.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+          QTL::ROSMAP:brain_naive[leafcutter]               Brain_ROSMAP                                                           https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000025/QTD000438/QTD000438.cc.tsv.gz                                   READY(0 traits|TABIX_PYSAM|19.4s)
+              QTL::CommonMind:DLPFC_naive[tx]          Brain_Bulk_Cohort                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000008/QTD000077/QTD000077.all.tsv.gz                     ERROR(ValueError: iteration failed (error code)
+                  QTL::ROSMAP:brain_naive[tx]               Brain_ROSMAP                                                           https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000025/QTD000436/QTD000436.cc.tsv.gz                                   READY(0 traits|TABIX_PYSAM|26.0s)
+      QTL::CommonMind:DLPFC_naive[leafcutter]          Brain_Bulk_Cohort                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000008/QTD000079/QTD000079.all.tsv.gz                     ERROR(OSError: could not open b'https://ftp.eb)
+                   QTL::GTEx:brain_cortex[ge]                 Brain_GTEx                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000171/QTD000171.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+                  QTL::GTEx:brain_caudate[ge]                 Brain_GTEx                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000156/QTD000156.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+           QTL::GTEx:brain_frontal_cortex[ge]                 Brain_GTEx                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000176/QTD000176.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+                  QTL::GTEx:brain_putamen[ge]                 Brain_GTEx                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000196/QTD000196.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+              QTL::GTEx:brain_hippocampus[ge]                 Brain_GTEx                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000181/QTD000181.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+QTL::GTEx:brain_anterior_cingulate_cortex[ge]                 Brain_GTEx                                                          https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000151/QTD000151.all.tsv.gz                                         READY(1 traits|CACHED|0.0s)
+                            GWAS::SCZ2026_EUR                Psychiatric https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90128001-GCST90129000/GCST90128471/harmonised/35396580-GCST90128471-EFO_0000692.h.tsv.gz                           CACHED(SCZ2026_EUR__cd40.parquet)(n=2597)
+                              GWAS::ANX_STROM                Psychiatric         https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST007001-GCST008000/GCST007201/harmonised/31116379-GCST007201-EFO_0006788.h.tsv.gz                             CACHED(ANX_STROM__cd40.parquet)(n=2494)
+                                    GWAS::OCD                Psychiatric         https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST005001-GCST006000/GCST005161/harmonised/28761083-GCST005161-EFO_0004242.h.tsv.gz                                   CACHED(OCD__cd40.parquet)(n=2374)
+                               GWAS::MS_IMSGC             Autoimmune_CNS         https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST005001-GCST006000/GCST005531/harmonised/24076602-GCST005531-EFO_0003885.h.tsv.gz PUBLIC_EBI_ERR(<urlopen error [Errno 111] Connection refused>)(n=0)
+
+
+[SECTION 1] MODULE 1C — BRYOIS 2022 8-CELL-TYPE BRAIN CIS-EQTL PROFILE & DIRECT NEUROVASCULAR-GLIAL COLOC
+----------------------------------------------------------------------------------------------------------------------
+Zenodo Status: cached=8 | downloaded=0 | failed=0 | offline=0 | Tau_CellSpecificity=0.2267 | CellType_ACAT_p=0.00012872052143525492
+
+1A. Bryois 2022 Cell-Type Lead cis-eQTLs for CD40:
+Gene         Cell_Type      CL_ID      Lineage  Lead_SNP  Dist_TSS     Beta      SE  Z_eqtl  F_stat   P_eqtl  Strong_IV_F10  N_SNPs_Tested  bar_increment
+CD40         Pericytes CL:0000669 non_neuronal  rs467247    343628 -0.54920 0.13270 -4.1388   17.13 0.000035           True           3780              0
+CD40        Astrocytes CL:0000127 non_neuronal rs6074028      7946  0.44216 0.13260  3.3346   11.12 0.000854           True           3780              0
+CD40         Microglia CL:0000129 non_neuronal rs1888235   -122945  0.31743 0.09759  3.2527   10.58 0.001143           True           3780              0
+CD40 Endothelial.cells CL:0000115 non_neuronal rs3091520    511728  0.39664 0.13156  3.0149    9.09 0.002571          False           3780              0
+
+1B. Bryois 2022 Cell-Type x GWAS Direct Coloc.ABF (Sign-Invariant Full Cis-Window):
+        Cell_Type      CL_ID      Lineage                                               Cone_Key       Trait Top_eQTL_SNP  n_shared  Top_eQTL_F  GWAS_Z_at_Lead  p_smr_unsigned   PP_H1   PP_H2   PP_H3   PP_H4  Coloc_Pass_080  bar_increment
+        Microglia CL:0000129 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000129   ANX_STROM    rs1888235      1630       10.58           1.925        0.097615 0.00064 0.63583 0.13163 0.22884           False              0
+        Microglia CL:0000129 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000129 SCZ2026_EUR    rs1888235      1687       10.58          -0.720        0.482307 0.04953 0.43945 0.09295 0.18439           False              0
+Endothelial.cells CL:0000115 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000115   ANX_STROM    rs3091520      1630        9.09          -1.358        0.215519 0.00046 0.84362 0.09500 0.05686           False              0
+        Pericytes CL:0000669 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000669   ANX_STROM     rs467247      1630       17.13          -1.771        0.103494 0.00132 0.68060 0.27488 0.03991           False              0
+       Astrocytes CL:0000127 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000127   ANX_STROM    rs6074028      1630       11.12          -3.688        0.013386 0.00076 0.79878 0.15702 0.03959           False              0
+Endothelial.cells CL:0000115 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000115 SCZ2026_EUR    rs3091520      1687        9.09           1.830        0.117696 0.03502 0.56747 0.06583 0.02992           False              0
+        Pericytes CL:0000669 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000669 SCZ2026_EUR     rs467247      1687       17.13           0.082        0.934977 0.09788 0.45056 0.18404 0.02792           False              0
+       Astrocytes CL:0000127 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000127 SCZ2026_EUR    rs6074028      1687       11.12           2.019        0.084172 0.05613 0.52940 0.10553 0.02742           False              0
+        Microglia CL:0000129 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000129         OCD    rs1888235      1600       10.58           0.559        0.581387 0.14791 0.08836 0.01809 0.02436           False              0
+        Pericytes CL:0000669 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000669         OCD     rs467247      1600       17.13           1.408        0.182593 0.25285 0.07726 0.03097 0.00823           False              0
+Endothelial.cells CL:0000115 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000115         OCD    rs3091520      1600        9.09          -0.258        0.797438 0.08775 0.09767 0.01074 0.00655           False              0
+       Astrocytes CL:0000127 non_neuronal UBERON:0000956|eqtl|adult|disease-liability|CL:0000127         OCD    rs6074028      1600       11.12           2.289        0.059132 0.14316 0.09091 0.01753 0.00630           False              0
+
+
+[SECTION 2] MODULE 1A — MICROGLIA & ADULT BRAIN BULK eQTL (`ge`) SMR + HEIDI + COLOC.ABF
+----------------------------------------------------------------------------------------------------------------------
+         Category                              Dataset                                                   Cone_Key       Trait    Top_SNP  n_shared    b_smr   z_smr    p_smr  F_stat  p_heidi   PP_H3   PP_H4  H2_Gate_Pass
+     Brain_ROSMAP                   ROSMAP:brain_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs4239702      2348 -0.10627 -4.0932 0.000043   71.35  0.28503 0.00775 0.98773          True
+       Brain_GTEx                   GTEx:brain_putamen            putamen|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs4239702      2343 -0.09105 -3.4678 0.000525   26.68  0.77418 0.01066 0.98088          True
+       Brain_GTEx               GTEx:brain_hippocampus        hippocampus|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs1883832      2165 -0.09115 -3.3351 0.000853   24.84  0.36001 0.02146 0.96314          True
+       Brain_GTEx            GTEx:brain_frontal_cortex     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs4239702      2203 -0.12629 -3.1708 0.001520   18.59  0.20356 0.01722 0.94118          True
+       Brain_GTEx GTEx:brain_anterior_cingulate_cortex anterior-cingulate|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs4810485      2193 -0.11232 -3.0157 0.002564   17.20  0.09822 0.02324 0.92044          True
+       Brain_GTEx                    GTEx:brain_cortex     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs2143699      2352 -0.06009 -2.5328 0.011314   30.59  0.04952 0.07121 0.88990         False
+       Brain_GTEx                   GTEx:brain_caudate            caudate|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs4578918      2340 -0.10791 -3.2218 0.001274   15.59  0.86058 0.04340 0.87315          True
+       Brain_GTEx                   GTEx:brain_caudate            caudate|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs4578918      2387 -0.13558 -2.8818 0.003954   15.59  0.26842 0.03425 0.84920          True
+       Brain_GTEx GTEx:brain_anterior_cingulate_cortex anterior-cingulate|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs4810485      2154 -0.08219 -3.1922 0.001412   17.20  0.56936 0.08309 0.81504          True
+       Brain_GTEx               GTEx:brain_hippocampus        hippocampus|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs1883832      2124 -0.06528 -3.5299 0.000416   24.84  0.16702 0.19472 0.78296         False
+       Brain_GTEx                    GTEx:brain_cortex     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs2143699      2307 -0.04098 -2.4080 0.016040   30.59  0.06125 0.21818 0.77787         False
+       Brain_GTEx            GTEx:brain_frontal_cortex     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs4239702      2164 -0.08463 -3.2324 0.001227   18.59  0.71884 0.10558 0.76794         False
+       Brain_GTEx                   GTEx:brain_putamen            putamen|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs4239702      2296 -0.06101 -3.5489 0.000387   26.68  0.48962 0.24115 0.72428         False
+     Brain_ROSMAP                   ROSMAP:brain_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs4239702      2324 -0.07122 -4.2285 0.000024   71.35  0.16426 0.32811 0.67031         False
+     Brain_ROSMAP                   ROSMAP:brain_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000         OCD  rs4239702      2251 -0.11242 -3.1990 0.001379   71.35  0.08977 0.04299 0.66537         False
+       Brain_GTEx                   GTEx:brain_putamen            putamen|eqtl|adult|disease-liability|CL:0000000         OCD  rs4239702      2203 -0.09632 -2.8726 0.004071   26.68  0.24325 0.03614 0.64557         False
+       Brain_GTEx               GTEx:brain_hippocampus        hippocampus|eqtl|adult|disease-liability|CL:0000000         OCD  rs1883832      2041 -0.09984 -2.8478 0.004402   24.84  0.07660 0.03909 0.61227         False
+       Brain_GTEx            GTEx:brain_frontal_cortex     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000         OCD  rs4239702      2084 -0.13359 -2.6969 0.007000   18.59  0.86517 0.02835 0.44909         False
+       Brain_GTEx GTEx:brain_anterior_cingulate_cortex anterior-cingulate|eqtl|adult|disease-liability|CL:0000000         OCD  rs4810485      2082 -0.12753 -2.6842 0.007271   17.20  0.46235 0.02909 0.42606         False
+       Brain_GTEx                    GTEx:brain_cortex     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000         OCD  rs2143699      2208 -0.03541 -1.0286 0.303648   30.59  0.02745 0.07714 0.33442         False
+       Brain_GTEx                   GTEx:brain_caudate            caudate|eqtl|adult|disease-liability|CL:0000000         OCD  rs4578918      2243 -0.14216 -2.5509 0.010744   15.59  0.78712 0.02722 0.32780         False
+Brain_Bulk_Cohort               CommonMind:DLPFC_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR rs73115010      2449 -0.04317 -0.9922 0.321089    9.97  0.55721 0.11187 0.16784         False
+        Microglia           Young_2019:microglia_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000129 SCZ2026_EUR rs55943410      2090  0.04757  1.6512 0.098705   16.05  0.02238 0.11394 0.10127         False
+Brain_Bulk_Cohort                       BrainSeq:brain     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000         OCD  rs6074019      2200 -0.06955 -1.5613 0.118457   23.76  0.06460 0.09557 0.09277         False
+        Microglia           Young_2019:microglia_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000129   ANX_STROM rs55943410      2051 -0.00928 -0.6320 0.527369   16.05  0.26100 0.17453 0.07796         False
+Brain_Bulk_Cohort                       BrainSeq:brain     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000   ANX_STROM  rs6074019      2267 -0.07122 -2.8045 0.005040   23.76  0.12589 0.77296 0.06940         False
+Brain_Bulk_Cohort               CommonMind:DLPFC_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000   ANX_STROM rs73115010      2386 -0.08870 -2.3055 0.021139    9.97  0.43292 0.18594 0.05931         False
+Brain_Bulk_Cohort               CommonMind:DLPFC_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000         OCD rs73115010      2302 -0.17416 -2.1718 0.029871    9.97  0.23804 0.02463 0.01897         False
+        Microglia           Young_2019:microglia_naive     UBERON:0000956|eqtl|adult|disease-liability|CL:0000129         OCD rs55943410      1998  0.07643  2.0839 0.037170   16.05  0.28091 0.02157 0.01477         False
+Brain_Bulk_Cohort                       BrainSeq:brain     UBERON:0000956|eqtl|adult|disease-liability|CL:0000000 SCZ2026_EUR  rs6074019      2328 -0.02408 -0.8366 0.402809   23.76  0.05876 0.54379 0.01182         False
+
+
+[SECTION 3] MODULE 1B — CGR v2 ISOFORM (`tx`) & SPLICING (`leafcutter`) RESOLUTION (sCD40 EXON-6 SKIPPING vs mCD40)
+----------------------------------------------------------------------------------------------------------------------
+  No `tx`/`leafcutter`/`txrevise` pairs evaluated.
+
+
+[SECTION 4] CROSS-CONE CONSISTENCY (`cauchy_acat`) & EPISTEMIC H2 GATE SUMMARY (BAR_INCREMENT=0)
+----------------------------------------------------------------------------------------------------------------------
+         Category Quant_Method       Trait  N_Pairs  Max_PP_H4  Max_F_stat  Sign_Concordance  Cone_SMR_ACAT_p  N_H2_Gate_Pass  bar_increment
+     Brain_ROSMAP           ge SCZ2026_EUR        1     0.9877       71.35               1.0         0.000043               1              0
+       Brain_GTEx           ge SCZ2026_EUR        6     0.9809       30.59               1.0         0.001343               5              0
+       Brain_GTEx           ge   ANX_STROM        6     0.8731       30.59               1.0         0.000815               2              0
+     Brain_ROSMAP           ge   ANX_STROM        1     0.6703       71.35               1.0         0.000024               0              0
+     Brain_ROSMAP           ge         OCD        1     0.6654       71.35               1.0         0.001379               0              0
+       Brain_GTEx           ge         OCD        6     0.6456       30.59               1.0         0.007071               0              0
+Brain_Bulk_Cohort           ge SCZ2026_EUR        2     0.1678       23.76               1.0         0.359493               0              0
+        Microglia           ge SCZ2026_EUR        1     0.1013       16.05               1.0         0.098705               0              0
+Brain_Bulk_Cohort           ge         OCD        2     0.0928       23.76               1.0         0.047912               0              0
+        Microglia           ge   ANX_STROM        1     0.0780       16.05               1.0         0.527369               0              0
+Brain_Bulk_Cohort           ge   ANX_STROM        2     0.0694       23.76               1.0         0.008141               0              0
+        Microglia           ge         OCD        1     0.0148       16.05               1.0         0.037170               0              0
+
+
+[SECTION 5] MODULE 2A — KRIGING-AUDITED EB MULTI-EFFECT SuSiE-RSS (L=5, H2_FINEMAPPED -> H2_FINEMAP_COLOC)
+----------------------------------------------------------------------------------------------------------------------
+      Trait               LD_Panel  n_snps_in_model  kriging_mismatch  n_kriging_outliers_pruned pruned_outliers  rss_lambda  n_active_effects  n_pure_CS95  Top_PIP Top_PIP_SNP  Lead_CS95_Size  Lead_CS95_Purity       Canonical_Leads_In_CS95  H2_FINEMAP_COLOC_Eligible                                 Credible_Sets_Detail  bar_increment
+SCZ2026_EUR 1000G_EUR_PLINK(n=503)              778           12.3832                          0                      0.0293                 5            1  0.15794   rs6065926              17            0.5982 rs1883832,rs4239702,rs4810485                      False  CS1:rs6065926(n=17,pur=0.5982,PIP=0.1579,V=18.4257)              0
+  ANX_STROM 1000G_EUR_PLINK(n=503)              793           15.9664                          1      rs75872042      0.0596                 5            1  0.18544  rs12624433              12            0.6588                          NONE                      False CS1:rs12624433(n=12,pur=0.6588,PIP=0.1854,V=25.4808)              0
+        OCD 1000G_EUR_PLINK(n=503)              787           15.3395                          1      rs75432705      0.0442                 5            0  0.06021   rs6094273             787            0.0000                          NONE                      False                                         NO_PURE_CS95              0
+
+
+[SECTION 6] MODULE 2B — CROSS-TRAIT 95% CREDIBLE-SET OVERLAP & CANONICAL CD40 LEAD-SNP AUDIT
+----------------------------------------------------------------------------------------------------------------------
+  Trait_A     Trait_B  CS95_Size_A  CS95_Size_B  Shared_CS95_SNPs  Jaccard_Index Canonical_Leads_In_Overlap                                                              Overlap_Sample_SNPs  bar_increment
+ANX_STROM SCZ2026_EUR           12           17                11         0.6111                       NONE rs13037326,rs2024568,rs2425752,rs3746522,rs4578918,rs6032660,rs6032662,rs6032663              0
+
+
+[SECTION 7] MODULE 3A — FORMAL MULTI-TRAIT COLOCALIZATION (HyPrColoc: Brain/Microglia + sCD40/mCD40 + SCZ/ANX/OCD/MS)
+----------------------------------------------------------------------------------------------------------------------
+{
+  "full_set": {
+    "traits": [
+      "CD40_ROSMAP_eQTL",
+      "CD40_Microglia_eQTL",
+      "SCZ2026_EUR",
+      "ANX_STROM",
+      "OCD"
+    ],
+    "n_traits": 5,
+    "ppfc": 0.01611,
+    "p_reg": 0.01786,
+    "p_align": 0.90198,
+    "candidate_snp": "rs4239702",
+    "pp_explained_by_snp": 0.9143,
+    "snp_idx": 0
+  },
+  "full_set_ppfc": 0.01611,
+  "full_set_p_reg": 0.01786,
+  "full_set_p_align": 0.90198,
+  "clusters": [
+    {
+      "traits": [
+        "CD40_ROSMAP_eQTL",
+        "SCZ2026_EUR",
+        "ANX_STROM"
+      ],
+      "n_traits": 3,
+      "ppfc": 0.83018,
+      "p_reg": 0.92174,
+      "p_align": 0.90067,
+      "candidate_snp": "rs4239702",
+      "pp_explained_by_snp": 0.9111,
+      "snp_idx": 0
+    }
+  ],
+  "n_shared_snps": 1913,
+  "traits_evaluated": [
+    "CD40_ROSMAP_eQTL",
+    "CD40_Microglia_eQTL",
+    "SCZ2026_EUR",
+    "ANX_STROM",
+    "OCD"
+  ]
+}
+
+
+[SECTION 8] MODULE 3B — AUTOIMMUNE (MS) vs PSYCHIATRIC (SCZ/ANX/OCD) & sCD40/mCD40 ISOFORM POLARITY ALIGNMENT
+----------------------------------------------------------------------------------------------------------------------
+Pleiotropy & Isoform Verdict: {
+  "status": "EVALUATED",
+  "per_snp": [
+    {
+      "SNP": "rs1883832",
+      "CD40_Up_Allele": "C",
+      "MS_Sign": 0,
+      "Psychiatric_Signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "sCD40_Sign": 0,
+      "mCD40_Sign": 0,
+      "Verdict": "PSYCHIATRIC_UNIFORM_PROTECTIVE_MS_PENDING",
+      "Isoform_Verdict": "ISOFORM_NOT_SHARED"
+    },
+    {
+      "SNP": "rs4239702",
+      "CD40_Up_Allele": "C",
+      "MS_Sign": 0,
+      "Psychiatric_Signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "sCD40_Sign": 0,
+      "mCD40_Sign": 0,
+      "Verdict": "PSYCHIATRIC_UNIFORM_PROTECTIVE_MS_PENDING",
+      "Isoform_Verdict": "ISOFORM_NOT_SHARED"
+    },
+    {
+      "SNP": "rs4810485",
+      "CD40_Up_Allele": "G",
+      "MS_Sign": 0,
+      "Psychiatric_Signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "sCD40_Sign": 0,
+      "mCD40_Sign": 0,
+      "Verdict": "PSYCHIATRIC_UNIFORM_PROTECTIVE_MS_PENDING",
+      "Isoform_Verdict": "ISOFORM_NOT_SHARED"
+    }
+  ]
+}
+
+Per-SNP Polarity Table (Aligned to CD40-Expression-Increasing Allele):
+      SNP CD40_Up_Allele               Trait  Beta_aligned_CD40_up      SE  Z_aligned_CD40_up        P_val  Direction_vs_CD40_Up
+rs4239702              C    CD40_ROSMAP_eQTL               0.35666 0.04222              8.447 2.994000e-17         RISK_OR_UP(+)
+rs4239702              C CD40_Microglia_eQTL               0.21755 0.09696              2.244 2.485000e-02         RISK_OR_UP(+)
+rs4239702              C         SCZ2026_EUR              -0.03790 0.00810             -4.679 2.878000e-06 PROTECTIVE_OR_DOWN(-)
+rs4239702              C           ANX_STROM              -0.02540 0.00520             -4.885 1.036000e-06 PROTECTIVE_OR_DOWN(-)
+rs4239702              C                 OCD              -0.04010 0.01160             -3.456 5.473000e-04 PROTECTIVE_OR_DOWN(-)
+rs1883832              C    CD40_ROSMAP_eQTL               0.34616 0.04398              7.871 3.523000e-15         RISK_OR_UP(+)
+rs1883832              C CD40_Microglia_eQTL               0.22621 0.10725              2.109 3.493000e-02         RISK_OR_UP(+)
+rs1883832              C         SCZ2026_EUR              -0.03770 0.00840             -4.488 7.185000e-06 PROTECTIVE_OR_DOWN(-)
+rs1883832              C           ANX_STROM              -0.02700 0.00540             -5.000 5.726000e-07 PROTECTIVE_OR_DOWN(-)
+rs1883832              C                 OCD              -0.04130 0.01190             -3.470 5.201000e-04 PROTECTIVE_OR_DOWN(-)
+rs4810485              G    CD40_ROSMAP_eQTL               0.34412 0.04357              7.898 2.835000e-15         RISK_OR_UP(+)
+rs4810485              G CD40_Microglia_eQTL               0.22621 0.10725              2.109 3.493000e-02         RISK_OR_UP(+)
+rs4810485              G         SCZ2026_EUR              -0.03690 0.00840             -4.393 1.118000e-05 PROTECTIVE_OR_DOWN(-)
+rs4810485              G           ANX_STROM              -0.02700 0.00540             -5.000 5.726000e-07 PROTECTIVE_OR_DOWN(-)
+rs4810485              G                 OCD              -0.04190 0.01190             -3.521 4.299000e-04 PROTECTIVE_OR_DOWN(-)
+
+
+[SECTION 9] CGR v2 (cgr-v2.grok.me) MECHANISTIC & EPISTEMIC SYNTHESIS LEDGER
+----------------------------------------------------------------------------------------------------------------------
+  - Coloc + SMR + HEIDI H2-Gate Passing Pairs (all QTLs)                         : 8
+  - Isoform / LeafCutter sQTL H2-Gate Passing Pairs (sCD40/mCD40)                : 0
+  - Bryois Neurovascular-Glial Cell-Type Coloc Pairs (PP.H4 >= 0.80)             : 0
+  - EB SuSiE-RSS Models Eligible for H2_FINEMAP_COLOC (Pure CS95 & PIP>=0.80)    : 0
+  - Traits Showing Secondary Independent Signals (n_pure_CS95 >= 2)              : 0
+  - HyPrColoc Full-Set PPFC                                                      : 0.01611
+  - Epistemic Lock Enforcement                                                   : BAR_INCREMENT=0 (No automatic H3 promotion)
+
+
+[SECTION 10] DEVIATIONS, PENDING EXTERNAL ASSETS & DIAGNOSTICS
+----------------------------------------------------------------------------------------------------------------------
+  - [QTL_FETCH_ERR] CommonMind:DLPFC_naive[tx]: ValueError: iteration failed (error code -2)
+  - [QTL_FETCH_ERR] CommonMind:DLPFC_naive[leafcutter]: OSError: could not open b'https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000008/QTD000079/QTD000079.cc.tsv.gz
+  - [EBI_MANIFEST_ERR] HTTP GET failed for https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000005/QTD000053/QTD000053.cc.tsv.gz: <urlopen error [Errno 111] Connection refused>
+  - [GWAS_UNAVAILABLE] MS_IMSGC: PUBLIC_EBI_ERR(<urlopen error [Errno 111] Connection refused>)
+
+
+[SECTION 11] OUTPUT FILES & SHA-256 REPRODUCIBILITY MANIFEST
+----------------------------------------------------------------------------------------------------------------------
+  6a19cd73ecdfa96b7ffa627d862be0dec1d424024d13039ffdf6ae14fdc440f9  086SvBp2_v4_CD40_CS95_overlap.csv
+  511327d55ad9259cd45c5454dffcbbe25b6369c3448126b60389d6559939aa99  086SvBp2_v4_CD40_EB_SuSiE_RSS.csv
+  a37c562398be1293c594924333a684ac73576300dfa66907873eee42088638f0  086SvBp2_v4_CD40_bryois_8celltype_eqtls.csv
+  b6872d4fed6c2abb498f045051cbb387c16d4029cd563b483f1340acecd28c71  086SvBp2_v4_CD40_bryois_celltype_coloc.csv
+  098271eb2fa87173ba58c53da957ab5442548b53e52c069eea9a8211dc107095  086SvBp2_v4_CD40_celltype_isoform_coloc.csv
+  828d98bb8160917c8dd3844536e02221329b711c94c7004df4175380dd371804  086SvBp2_v4_CD40_cross_cone_summary.csv
+  d009208656ce7c33de3cc0a20470fe7fea4fa78a94ee7f37242ea19d365aaa71  086SvBp2_v4_CD40_polarity_alignment.csv
+  ec6898b3a8cc377a1dfe5258a5c54527186b14d858aa66be0438efb08048ff2c  086SvBp2_v4_HyPrColoc_results.json
+  6a8ed045634b74855cd09b507cad0e1f4c2a8b01677e59e22c70966129857651  086SvBp2_v4_asset_audit.csv
+  c4216ea063509f0134994507e6892d748c4d0a34f8c04cfd32e12433cecea7dc  086SvBp2_v4_dual_ledger.json
+  4ceb3a22a36c34d3e2364c0ac140015c41ae36f9880617897643d2558c22b42f  Fig1_086SvBp2_v4_CD40_celltype_isoform_coloc.pdf
+  574f9c5e487f6353eb40aa513e2cc4b9ee49013e5c5d6b652dceec83d68bbcd5  Fig1_086SvBp2_v4_CD40_celltype_isoform_coloc.png
+  80bce6e115a1e5490f87f0234eb5739745cd7a019e91390495d563e44c3c33d7  Fig2_086SvBp2_v4_CD40_polarity_alignment.pdf
+  5250ba4c6713c4a24a55e1c9ac66e79dd0c3b0ee9e4b65dadf7af68fc290b8c8  Fig2_086SvBp2_v4_CD40_polarity_alignment.png
+  ee55352bd7658173df77aa1b3dc2a906b94ff997de206cd028c6993e24f9eedc  Fig3_086SvBp2_v4_CD40_bryois_8celltype_Fstat.pdf
+  a1a18389ca80c4051b9ab4958787b29dd67e846a4cbaaf91c4ccdf5070a52305  Fig3_086SvBp2_v4_CD40_bryois_8celltype_Fstat.png
+  b5a7d20c95d3985542dc14e70c3c68cc8cf5664cdd67ec7fda4e024f4e383383  Fig4_086SvBp2_v4_bryois_neurovascular_coloc.pdf
+  7056fcb17da81540f05cc7dcefa13161ce783299d1f7df20002c1e2e2f16433c  Fig4_086SvBp2_v4_bryois_neurovascular_coloc.png
+======================================================================================================================

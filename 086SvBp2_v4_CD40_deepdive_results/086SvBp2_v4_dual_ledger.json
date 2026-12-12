@@ -1,0 +1,150 @@
+{
+  "bar_increment": 0,
+  "bryois_diag": {
+    "cached": 8,
+    "celltype_acat_p": 0.00012872052143525492,
+    "downloaded": 0,
+    "failed": 0,
+    "n_celltypes_detected": 4,
+    "offline": 0,
+    "tau_specificity": 0.2267
+  },
+  "cgr_enter": "installed:cgr_enter(5.1.0)",
+  "enter_twas": "installed:enter_twas(1.4.0)",
+  "epistemic_lock": "BAR_INCREMENT=0: Fine-mapping, isoform, neurovascular-glial, and HyPrColoc resolution enforces strict H2 gating without automatic H3 promotion.",
+  "hyprcoloc": {
+    "clusters": [
+      {
+        "candidate_snp": "rs4239702",
+        "n_traits": 3,
+        "p_align": 0.90067,
+        "p_reg": 0.92174,
+        "pp_explained_by_snp": 0.9111,
+        "ppfc": 0.83018,
+        "snp_idx": 0,
+        "traits": [
+          "CD40_ROSMAP_eQTL",
+          "SCZ2026_EUR",
+          "ANX_STROM"
+        ]
+      }
+    ],
+    "full_set": {
+      "candidate_snp": "rs4239702",
+      "n_traits": 5,
+      "p_align": 0.90198,
+      "p_reg": 0.01786,
+      "pp_explained_by_snp": 0.9143,
+      "ppfc": 0.01611,
+      "snp_idx": 0,
+      "traits": [
+        "CD40_ROSMAP_eQTL",
+        "CD40_Microglia_eQTL",
+        "SCZ2026_EUR",
+        "ANX_STROM",
+        "OCD"
+      ]
+    },
+    "full_set_p_align": 0.90198,
+    "full_set_p_reg": 0.01786,
+    "full_set_ppfc": 0.01611,
+    "n_shared_snps": 1913,
+    "traits_evaluated": [
+      "CD40_ROSMAP_eQTL",
+      "CD40_Microglia_eQTL",
+      "SCZ2026_EUR",
+      "ANX_STROM",
+      "OCD"
+    ]
+  },
+  "locus": {
+    "chr": "20",
+    "end_b37": 44758502,
+    "end_b38": 46130378,
+    "ensg": "ENSG00000101017",
+    "exon6_tm_b38": [
+      46125293,
+      46125386
+    ],
+    "gene": "CD40",
+    "isoform_annotations": {
+      "ENST00000372276": "CD40-202_soluble_sCD40_exon6_skipping_decoy",
+      "ENST00000372285": "CD40-201_canonical_mCD40_membrane_bound",
+      "ENST00000462857": "CD40-203_retained_intron_or_truncated",
+      "ENST00000478921": "CD40-204_processed_transcript",
+      "ENST00000492576": "CD40-205_noncoding_or_alt_splice"
+    },
+    "lead_rsids": [
+      "rs4239702",
+      "rs1883832",
+      "rs4810485"
+    ],
+    "start_b37": 44746911,
+    "start_b38": 46118240,
+    "tss_b38": 46118240
+  },
+  "polarity_verdict": {
+    "per_snp": [
+      {
+        "CD40_Up_Allele": "C",
+        "Isoform_Verdict": "ISOFORM_NOT_SHARED",
+        "MS_Sign": 0,
+        "Psychiatric_Signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "SNP": "rs1883832",
+        "Verdict": "PSYCHIATRIC_UNIFORM_PROTECTIVE_MS_PENDING",
+        "mCD40_Sign": 0,
+        "sCD40_Sign": 0
+      },
+      {
+        "CD40_Up_Allele": "C",
+        "Isoform_Verdict": "ISOFORM_NOT_SHARED",
+        "MS_Sign": 0,
+        "Psychiatric_Signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "SNP": "rs4239702",
+        "Verdict": "PSYCHIATRIC_UNIFORM_PROTECTIVE_MS_PENDING",
+        "mCD40_Sign": 0,
+        "sCD40_Sign": 0
+      },
+      {
+        "CD40_Up_Allele": "G",
+        "Isoform_Verdict": "ISOFORM_NOT_SHARED",
+        "MS_Sign": 0,
+        "Psychiatric_Signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "SNP": "rs4810485",
+        "Verdict": "PSYCHIATRIC_UNIFORM_PROTECTIVE_MS_PENDING",
+        "mCD40_Sign": 0,
+        "sCD40_Sign": 0
+      }
+    ],
+    "status": "EVALUATED"
+  },
+  "study_id": "086SvBp2",
+  "upstream_086SvB_baseline": {
+    "Gene": "CD40",
+    "Role": "Independent_Anchor_14",
+    "best_dataset": "ROSMAP:brain_naive",
+    "best_tier": "H2_FINEMAPPED",
+    "best_trait": "SCZ2026_EUR",
+    "max_F": 71.35,
+    "max_PIP": 0.0939,
+    "max_PPH4": 0.986,
+    "min_p_smr": 2.3527698312381864e-05,
+    "n_datasets": 10,
+    "n_pairs": 60,
+    "n_traits": 6,
+    "source": "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/tables/086SvB_v5_per_gene_best_evidence.csv"
+  },
+  "version": "v4.0-Enter-CD40-DeepDive"
+}

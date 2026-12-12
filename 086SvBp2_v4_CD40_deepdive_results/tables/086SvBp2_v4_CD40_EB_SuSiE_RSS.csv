@@ -1,0 +1,4 @@
+Trait,LD_Panel,n_snps_in_model,kriging_mismatch,n_kriging_outliers_pruned,pruned_outliers,rss_lambda,n_active_effects,n_pure_CS95,Top_PIP,Top_PIP_SNP,Lead_CS95_Size,Lead_CS95_Purity,Canonical_Leads_In_CS95,H2_FINEMAP_COLOC_Eligible,Credible_Sets_Detail,bar_increment
+SCZ2026_EUR,1000G_EUR_PLINK(n=503),778,12.3832,0,,0.0293,5,1,0.15794,rs6065926,17,0.5982,"rs1883832,rs4239702,rs4810485",False,"CS1:rs6065926(n=17,pur=0.5982,PIP=0.1579,V=18.4257)",0
+ANX_STROM,1000G_EUR_PLINK(n=503),793,15.9664,1,rs75872042,0.0596,5,1,0.18544,rs12624433,12,0.6588,NONE,False,"CS1:rs12624433(n=12,pur=0.6588,PIP=0.1854,V=25.4808)",0
+OCD,1000G_EUR_PLINK(n=503),787,15.3395,1,rs75432705,0.0442,5,0,0.06021,rs6094273,787,0.0,NONE,False,NO_PURE_CS95,0

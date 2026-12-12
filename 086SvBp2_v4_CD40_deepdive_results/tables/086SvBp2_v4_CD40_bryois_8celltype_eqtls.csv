@@ -1,0 +1,5 @@
+Gene,Cell_Type,CL_ID,Lineage,Lead_SNP,Dist_TSS,Beta,SE,Z_eqtl,F_stat,P_eqtl,Strong_IV_F10,N_SNPs_Tested,bar_increment
+CD40,Pericytes,CL:0000669,non_neuronal,rs467247,343628,-0.5492,0.1327,-4.1388,17.13,3.49152e-05,True,3780,0
+CD40,Astrocytes,CL:0000127,non_neuronal,rs6074028,7946,0.44216,0.1326,3.3346,11.12,0.000854276,True,3780,0
+CD40,Microglia,CL:0000129,non_neuronal,rs1888235,-122945,0.31743,0.09759,3.2527,10.58,0.00114323,True,3780,0
+CD40,Endothelial.cells,CL:0000115,non_neuronal,rs3091520,511728,0.39664,0.13156,3.0149,9.09,0.00257088,False,3780,0

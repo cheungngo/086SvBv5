@@ -1,0 +1,45 @@
+{
+  "full_set": {
+    "traits": [
+      "CD40_ROSMAP_eQTL",
+      "CD40_Microglia_eQTL",
+      "SCZ2026_EUR",
+      "ANX_STROM",
+      "OCD"
+    ],
+    "n_traits": 5,
+    "ppfc": 0.01611,
+    "p_reg": 0.01786,
+    "p_align": 0.90198,
+    "candidate_snp": "rs4239702",
+    "pp_explained_by_snp": 0.9143,
+    "snp_idx": 0
+  },
+  "full_set_ppfc": 0.01611,
+  "full_set_p_reg": 0.01786,
+  "full_set_p_align": 0.90198,
+  "clusters": [
+    {
+      "traits": [
+        "CD40_ROSMAP_eQTL",
+        "SCZ2026_EUR",
+        "ANX_STROM"
+      ],
+      "n_traits": 3,
+      "ppfc": 0.83018,
+      "p_reg": 0.92174,
+      "p_align": 0.90067,
+      "candidate_snp": "rs4239702",
+      "pp_explained_by_snp": 0.9111,
+      "snp_idx": 0
+    }
+  ],
+  "n_shared_snps": 1913,
+  "traits_evaluated": [
+    "CD40_ROSMAP_eQTL",
+    "CD40_Microglia_eQTL",
+    "SCZ2026_EUR",
+    "ANX_STROM",
+    "OCD"
+  ]
+}

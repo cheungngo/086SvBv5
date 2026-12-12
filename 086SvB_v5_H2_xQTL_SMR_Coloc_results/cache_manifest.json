@@ -1,0 +1,34 @@
+{
+  "study_id": "086SvB",
+  "version": "v5.0-Enter",
+  "cgr_enter": "installed:cgr_enter(5.1.0)",
+  "enter_twas": "installed:enter_twas(1.4.0)",
+  "tabix_backend": "pysam(0.24.1)",
+  "bar_increment": 0,
+  "n_targets": 19,
+  "n_brain_datasets": 10,
+  "n_pairs_evaluated": 1140,
+  "n_h2_finemap_coloc": 0,
+  "n_h2_finemapped": 2,
+  "elapsed_sec": 269.67,
+  "deviations": [
+    "[TABIX_PARTIAL_ERR] GTEx:brain_hippocampus: 1 errors (first: open(https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000181/QTD000181.all.tsv.gz): could not open file `https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000181/QTD000181.all.tsv.gz`)"
+  ],
+  "figures": [
+    "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/figures/Fig1_086SvB_v5_H2_promotion_landscape.pdf",
+    "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/figures/Fig1_086SvB_v5_H2_promotion_landscape.png",
+    "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/figures/Fig2_086SvB_v5_gene_x_trait_PPH4_heatmap.pdf",
+    "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/figures/Fig2_086SvB_v5_gene_x_trait_PPH4_heatmap.png",
+    "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/figures/Fig3_086SvB_v5_per_gene_best_tier.pdf",
+    "/content/drive/MyDrive/Dr Uccello/00_Studies/086_PsyDx_Rerun/086SvB_v5_H2_xQTL_SMR_Coloc_results/figures/Fig3_086SvB_v5_per_gene_best_tier.png"
+  ],
+  "files": {
+    "086SvB_v5_SMR_HEIDI_Coloc_all_pairs.csv": "6ab9b943a3fb12736850171c479a9f0f52c3526f9f3d311e6c638616c9186948",
+    "086SvB_v5_asset_audit.csv": "be87a4e5e4bab9ee0666296865d316d28c08a763e091931a6d294cf5f8ecc399",
+    "086SvB_v5_brain_cone_consistency.csv": "e7a526f23fa140b0c586040fb6a18731e4ce615cc5ddee6eaf3bceb7f2149e12",
+    "086SvB_v5_falsification_ledger.csv": "f5da9095021438d072d77bb7236c8c02c4f86e5b8de6304646e86c8dc04e2c47",
+    "086SvB_v5_per_gene_best_evidence.csv": "ae40f2daac07cafc04da95f8a7ed4a10c40d88755caf7a1bf89194140c1dc559",
+    "086SvB_v5_target_registry_19genes.csv": "ead5c54497eeac992f5cd96ced66900d632e380fc8501cf9f73386e5b336b3c2",
+    "086SvB_v5_dual_ledger.json": "f8effcee7d18346d68f84878cefac380be6082cbe9c99586d57aee4eb4049654"
+  }
+}

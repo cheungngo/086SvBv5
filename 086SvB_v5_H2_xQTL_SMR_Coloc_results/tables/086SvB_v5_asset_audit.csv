@@ -1,0 +1,18 @@
+Asset,Cone,Path_or_URL,Status
+GWAS::SCZ2026_EUR,Outcome_GWAS,/content/drive/MyDrive/Dr Uccello/00_Studies/Z_GWAS/pgc_tran/PGC3_SCZ_wave3.primary.autosome.public.v3.vcf.tsv.gz,READY
+GWAS::ANX_STROM,Outcome_GWAS,/content/drive/MyDrive/Dr Uccello/00_Studies/Z_GWAS/Anxiety_2026_Strom/ANX_2026_daner_fullANX_v12_woUTAH_11022026.gz,READY
+GWAS::MDD_EO,Outcome_GWAS,/content/drive/MyDrive/Dr Uccello/00_Studies/Z_GWAS/MDD_shorter2025/Nordic_eoMDD_formatted.txt.gz,READY
+GWAS::OCD,Outcome_GWAS,/content/drive/MyDrive/Dr Uccello/00_Studies/Z_GWAS/ocd2025_clean,READY
+GWAS::TICS,Outcome_GWAS,/content/drive/MyDrive/Dr Uccello/00_Studies/Z_GWAS/Tics/daner_TSTIC_NORDiC_iPSYCH_PGC_wo23andMe_180324.gz,READY
+GWAS::BPD_2025,Outcome_GWAS,/content/drive/MyDrive/Dr Uccello/00_Studies/Z_GWAS/daner_bpd15_2025_all_24b.gz,READY
+LD::1000G_EUR,Reference_LD(n=503),/content/drive/MyDrive/Dr Uccello/00_Studies/082_Depression_symptoms/082AvB_data/ref_1000g_eur/g1000_eur.bed,READY
+eQTL::BrainSeq:brain,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000005/QTD000051/QTD000051.all.tsv.gz,READY(19/19 genes)
+eQTL::ROSMAP:brain_naive,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000025/QTD000434/QTD000434.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_frontal_cortex,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000176/QTD000176.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_cortex,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000171/QTD000171.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_hippocampus,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000181/QTD000181.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_anterior_cingulate_cortex,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000151/QTD000151.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_amygdala,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000146/QTD000146.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_caudate,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000156/QTD000156.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_nucleus_accumbens,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000191/QTD000191.all.tsv.gz,READY(19/19 genes)
+eQTL::GTEx:brain_putamen,CNS-brain|eQTL|adult,https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000196/QTD000196.all.tsv.gz,READY(19/19 genes)
